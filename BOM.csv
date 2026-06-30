@@ -1,0 +1,6 @@
+Designator,Footprint,Quantity,Value,Name,LCSC Part #,Unit Price,Link
+BT2,HARWIN_S8201-46R,1,Battery_Cell,Harwin S8201-46R SMD Coin Cell Holder CR/BR1225,,£0.625 (~€0.73) ex VAT,https://uk.farnell.com/harwin/s8201-46r/holder-coin-cell-cr-br1225/dp/2056606
+D2,LED_D5.0mm,1,LED,Everlight 333-2SURD/S530-A3 5mm Red LED THT,C87271,$0.0163,https://www.lcsc.com/product-detail/Light-Emitting-Diodes-LED_333-2SURD-S530-A3-5mm-Red-hair-red_C87271.html
+R2,D_DO-41_SOD81_P10.16mm_Horizontal,1,R,ST 1N4007 Rectifier Diode DO-41 THT,C106903,$0.0100,https://www.lcsc.com/product-detail/C106903.html
+SW2,KSA_Tactile_SPST,1,SW_SPST,XKB TS-1187A-B-A-B SMD Tactile Switch SPST,C318884,$0.0105,https://www.lcsc.com/product-detail/C318884.html
+ 
